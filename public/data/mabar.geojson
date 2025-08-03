@@ -1,0 +1,3645 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": 1,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            57.34073830812345,
+            37.469369990104305
+          ],
+          [
+            57.34069113761725,
+            37.46974469013365
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 1,
+        "mabaar_ID": 6032,
+        "Width": 10,
+        "Hierarchy": 5,
+        "jahat_harkat": 1,
+        "Name": "طلوع",
+        "keyfiat_mabaar": 50,
+        "trafic": 1,
+        "Shape_Length": 41.77920174417672,
+        "traffic": "نامشخص",
+        "width": "نامشخص",
+        "hierarchy": "نامشخص"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 2,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            57.34069113761725,
+            37.46974469013365
+          ],
+          [
+            57.340665498386805,
+            37.469952325461726
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 2,
+        "mabaar_ID": 6032,
+        "Width": 10,
+        "Hierarchy": 5,
+        "jahat_harkat": 1,
+        "Name": "طلوع",
+        "keyfiat_mabaar": 50,
+        "trafic": 1,
+        "Shape_Length": 23.147051669912408,
+        "traffic": "نامشخص",
+        "width": "نامشخص",
+        "hierarchy": "نامشخص"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 3,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            57.340665498386805,
+            37.469952325461726
+          ],
+          [
+            57.34060561620805,
+            37.47043725598965
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 3,
+        "mabaar_ID": 6032,
+        "Width": 10,
+        "Hierarchy": 5,
+        "jahat_harkat": 1,
+        "Name": "طلوع",
+        "keyfiat_mabaar": 50,
+        "trafic": 1,
+        "Shape_Length": 54.059758361010864,
+        "traffic": "نامشخص",
+        "width": "نامشخص",
+        "hierarchy": "نامشخص"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 4,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            57.33925755766781,
+            37.470094180750934
+          ],
+          [
+            57.33994898861693,
+            37.47002346073499
+          ],
+          [
+            57.340665498386805,
+            37.469952325461726
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 4,
+        "mabaar_ID": 6033,
+        "Width": 10,
+        "Hierarchy": 5,
+        "jahat_harkat": 1,
+        "Name": "ایمان 7 _ هنر",
+        "keyfiat_mabaar": 38,
+        "trafic": 1,
+        "Shape_Length": 125.49008870613366,
+        "traffic": "نامشخص",
+        "width": "نامشخص",
+        "hierarchy": "نامشخص"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 5,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            57.3387303835075,
+            37.46825571683506
+          ],
+          [
+            57.33898418857416,
+            37.468612207208764
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 5,
+        "mabaar_ID": 6003,
+        "Width": 16,
+        "Hierarchy": 4,
+        "jahat_harkat": 1,
+        "Name": "ایمان",
+        "keyfiat_mabaar": 47,
+        "trafic": 2,
+        "Shape_Length": 45.474514223368125,
+        "traffic": "نامشخص",
+        "width": "نامشخص",
+        "hierarchy": "نامشخص"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 6,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            57.33898418857416,
+            37.468612207208764
+          ],
+          [
+            57.339066654241414,
+            37.469019646419156
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 6,
+        "mabaar_ID": 6003,
+        "Width": 16,
+        "Hierarchy": 4,
+        "jahat_harkat": 1,
+        "Name": "ایمان",
+        "keyfiat_mabaar": 47,
+        "trafic": 2,
+        "Shape_Length": 45.78707271846305,
+        "traffic": "نامشخص",
+        "width": "نامشخص",
+        "hierarchy": "نامشخص"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 7,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            57.339066654241414,
+            37.469019646419156
+          ],
+          [
+            57.33909160948603,
+            37.46915538291243
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 7,
+        "mabaar_ID": 6003,
+        "Width": 16,
+        "Hierarchy": 4,
+        "jahat_harkat": 1,
+        "Name": "ایمان",
+        "keyfiat_mabaar": 47,
+        "trafic": 2,
+        "Shape_Length": 15.219879495536095,
+        "traffic": "نامشخص",
+        "width": "نامشخص",
+        "hierarchy": "نامشخص"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 8,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            57.339161679042796,
+            37.46954017197928
+          ],
+          [
+            57.339194444690726,
+            37.46972950114154
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 8,
+        "mabaar_ID": 6003,
+        "Width": 16,
+        "Hierarchy": 4,
+        "jahat_harkat": 1,
+        "Name": "ایمان",
+        "keyfiat_mabaar": 47,
+        "trafic": 2,
+        "Shape_Length": 21.20368880452324,
+        "traffic": "نامشخص",
+        "width": "نامشخص",
+        "hierarchy": "نامشخص"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 9,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            57.33909160948603,
+            37.46915538291243
+          ],
+          [
+            57.33914395609424,
+            37.46944010528884
+          ],
+          [
+            57.339161679042796,
+            37.46954017197928
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 9,
+        "mabaar_ID": 6003,
+        "Width": 16,
+        "Hierarchy": 4,
+        "jahat_harkat": 1,
+        "Name": "ایمان",
+        "keyfiat_mabaar": 47,
+        "trafic": 2,
+        "Shape_Length": 43.13719006561158,
+        "traffic": "نامشخص",
+        "width": "نامشخص",
+        "hierarchy": "نامشخص"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 10,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            57.339194444690726,
+            37.46972950114154
+          ],
+          [
+            57.33925755766781,
+            37.470094180750934
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 10,
+        "mabaar_ID": 6003,
+        "Width": 16,
+        "Hierarchy": 4,
+        "jahat_harkat": 1,
+        "Name": "ایمان",
+        "keyfiat_mabaar": 47,
+        "trafic": 2,
+        "Shape_Length": 40.84185806304152,
+        "traffic": "نامشخص",
+        "width": "نامشخص",
+        "hierarchy": "نامشخص"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 11,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            57.33925755766781,
+            37.470094180750934
+          ],
+          [
+            57.339276487842056,
+            37.47020356047658
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 11,
+        "mabaar_ID": 6003,
+        "Width": 16,
+        "Hierarchy": 4,
+        "jahat_harkat": 1,
+        "Name": "ایمان",
+        "keyfiat_mabaar": 47,
+        "trafic": 2,
+        "Shape_Length": 12.249857339124976,
+        "traffic": "نامشخص",
+        "width": "نامشخص",
+        "hierarchy": "نامشخص"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 12,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            57.339276487842056,
+            37.47020356047658
+          ],
+          [
+            57.33935217465585,
+            37.4707225152298
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 12,
+        "mabaar_ID": 6003,
+        "Width": 16,
+        "Hierarchy": 4,
+        "jahat_harkat": 1,
+        "Name": "ایمان",
+        "keyfiat_mabaar": 47,
+        "trafic": 2,
+        "Shape_Length": 57.962246178052204,
+        "traffic": "نامشخص",
+        "width": "نامشخص",
+        "hierarchy": "نامشخص"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 13,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            57.33898418857416,
+            37.468612207208764
+          ],
+          [
+            57.33996369616648,
+            37.46827377540128
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 13,
+        "mabaar_ID": 6039,
+        "Width": 12,
+        "Hierarchy": 5,
+        "jahat_harkat": 1,
+        "Name": "ایمان 1 _ رنگین کمان",
+        "keyfiat_mabaar": 50,
+        "trafic": 1,
+        "Shape_Length": 94.40398162810979,
+        "traffic": "نامشخص",
+        "width": "نامشخص",
+        "hierarchy": "نامشخص"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 14,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            57.336943283119425,
+            37.46896597396643
+          ],
+          [
+            57.33706161330728,
+            37.46915811897612
+          ],
+          [
+            57.337084056494966,
+            37.469209948473306
+          ],
+          [
+            57.33709843778933,
+            37.46926356764463
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 14,
+        "mabaar_ID": 6001,
+        "Width": 12,
+        "Hierarchy": 4,
+        "jahat_harkat": 1,
+        "Name": "میثاق",
+        "keyfiat_mabaar": 40,
+        "trafic": 2,
+        "Shape_Length": 35.912882323429045,
+        "traffic": "نامشخص",
+        "width": "نامشخص",
+        "hierarchy": "نامشخص"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 15,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            57.33709843778933,
+            37.46926356764463
+          ],
+          [
+            57.33710469768485,
+            37.46932209809764
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 15,
+        "mabaar_ID": 6001,
+        "Width": 12,
+        "Hierarchy": 4,
+        "jahat_harkat": 1,
+        "Name": "میثاق",
+        "keyfiat_mabaar": 40,
+        "trafic": 2,
+        "Shape_Length": 6.5171111960939125,
+        "traffic": "نامشخص",
+        "width": "نامشخص",
+        "hierarchy": "نامشخص"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 16,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            57.33710469768485,
+            37.46932209809764
+          ],
+          [
+            57.337115992295544,
+            37.4696153311173
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 16,
+        "mabaar_ID": 6001,
+        "Width": 12,
+        "Hierarchy": 4,
+        "jahat_harkat": 1,
+        "Name": "میثاق",
+        "keyfiat_mabaar": 40,
+        "trafic": 2,
+        "Shape_Length": 32.54756090268609,
+        "traffic": "نامشخص",
+        "width": "نامشخص",
+        "hierarchy": "نامشخص"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 17,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            57.337115992295544,
+            37.4696153311173
+          ],
+          [
+            57.33713526601339,
+            37.470115677333006
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 17,
+        "mabaar_ID": 6001,
+        "Width": 12,
+        "Hierarchy": 4,
+        "jahat_harkat": 1,
+        "Name": "میثاق",
+        "keyfiat_mabaar": 40,
+        "trafic": 2,
+        "Shape_Length": 55.53621233859483,
+        "traffic": "نامشخص",
+        "width": "نامشخص",
+        "hierarchy": "نامشخص"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 18,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            57.33713526601339,
+            37.470115677333006
+          ],
+          [
+            57.337138708719806,
+            37.47018372343386
+          ],
+          [
+            57.33719650208281,
+            37.47061904502889
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 18,
+        "mabaar_ID": 6001,
+        "Width": 12,
+        "Hierarchy": 4,
+        "jahat_harkat": 1,
+        "Name": "میثاق",
+        "keyfiat_mabaar": 40,
+        "trafic": 2,
+        "Shape_Length": 56.12103532535451,
+        "traffic": "نامشخص",
+        "width": "نامشخص",
+        "hierarchy": "نامشخص"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 19,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            57.33720282741163,
+            37.47066641905606
+          ],
+          [
+            57.337268621754646,
+            37.47115916637113
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 19,
+        "mabaar_ID": 6001,
+        "Width": 12,
+        "Hierarchy": 4,
+        "jahat_harkat": 1,
+        "Name": "میثاق",
+        "keyfiat_mabaar": 40,
+        "trafic": 2,
+        "Shape_Length": 54.97572795937342,
+        "traffic": "نامشخص",
+        "width": "نامشخص",
+        "hierarchy": "نامشخص"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 20,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            57.33719650208281,
+            37.47061904502889
+          ],
+          [
+            57.33720282741163,
+            37.47066641905606
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 20,
+        "mabaar_ID": 6001,
+        "Width": 12,
+        "Hierarchy": 4,
+        "jahat_harkat": 1,
+        "Name": "میثاق",
+        "keyfiat_mabaar": 40,
+        "trafic": 2,
+        "Shape_Length": 5.285508593020831,
+        "traffic": "نامشخص",
+        "width": "نامشخص",
+        "hierarchy": "نامشخص"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 21,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            57.339194444690726,
+            37.46972950114154
+          ],
+          [
+            57.33806650817853,
+            37.470027115537896
+          ],
+          [
+            57.33797798405162,
+            37.47004365196864
+          ],
+          [
+            57.33713526601339,
+            37.470115677333006
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 21,
+        "mabaar_ID": 6027,
+        "Width": 8,
+        "Hierarchy": 5,
+        "jahat_harkat": 1,
+        "Name": "ایمان 6 _ فرهنگ",
+        "keyfiat_mabaar": 30,
+        "trafic": 1,
+        "Shape_Length": 188.04838177079097,
+        "traffic": "نامشخص",
+        "width": "نامشخص",
+        "hierarchy": "نامشخص"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 22,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            57.337115992295544,
+            37.4696153311173
+          ],
+          [
+            57.33797823110441,
+            37.469534126424435
+          ],
+          [
+            57.3380634994055,
+            37.46952073426325
+          ],
+          [
+            57.33814518633706,
+            37.469497086618006
+          ],
+          [
+            57.33863783037845,
+            37.46931922056859
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 22,
+        "mabaar_ID": 6028,
+        "Width": 8,
+        "Hierarchy": 5,
+        "jahat_harkat": 1,
+        "Name": "ایمان 4 _ عرفان",
+        "keyfiat_mabaar": 43,
+        "trafic": 1,
+        "Shape_Length": 139.96954219741946,
+        "traffic": "نامشخص",
+        "width": "نامشخص",
+        "hierarchy": "نامشخص"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 23,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            57.33863783037845,
+            37.46931922056859
+          ],
+          [
+            57.33909160948603,
+            37.46915538291243
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 23,
+        "mabaar_ID": 6028,
+        "Width": 8,
+        "Hierarchy": 5,
+        "jahat_harkat": 1,
+        "Name": "ایمان 4 _ عرفان",
+        "keyfiat_mabaar": 43,
+        "trafic": 1,
+        "Shape_Length": 44.05138984733184,
+        "traffic": "نامشخص",
+        "width": "نامشخص",
+        "hierarchy": "نامشخص"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 24,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            57.34026437434651,
+            37.46971967469743
+          ],
+          [
+            57.34069113761725,
+            37.46974469013365
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 24,
+        "mabaar_ID": 6034,
+        "Width": 6,
+        "Hierarchy": 5,
+        "jahat_harkat": 1,
+        "Name": null,
+        "keyfiat_mabaar": 50,
+        "trafic": 1,
+        "Shape_Length": 37.83919298680102,
+        "traffic": "نامشخص",
+        "width": "نامشخص",
+        "hierarchy": "نامشخص"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 25,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            57.339161679042796,
+            37.46954017197928
+          ],
+          [
+            57.33944715111942,
+            37.46951806467109
+          ],
+          [
+            57.339734862984606,
+            37.46948913950351
+          ],
+          [
+            57.34021293076584,
+            37.46944928828761
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 25,
+        "mabaar_ID": 6036,
+        "Width": 8,
+        "Hierarchy": 5,
+        "jahat_harkat": 1,
+        "Name": "ایمان 5",
+        "keyfiat_mabaar": 33,
+        "trafic": 1,
+        "Shape_Length": 93.51006450079689,
+        "traffic": "نامشخص",
+        "width": "نامشخص",
+        "hierarchy": "نامشخص"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 26,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            57.33655546809089,
+            37.47004118894922
+          ],
+          [
+            57.336802852020135,
+            37.47004324588001
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 26,
+        "mabaar_ID": 6024,
+        "Width": 6,
+        "Hierarchy": 5,
+        "jahat_harkat": 1,
+        "Name": null,
+        "keyfiat_mabaar": 45,
+        "trafic": 1,
+        "Shape_Length": 21.876445814206676,
+        "traffic": "نامشخص",
+        "width": "نامشخص",
+        "hierarchy": "نامشخص"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 27,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            57.33653279558035,
+            37.4695148938291
+          ],
+          [
+            57.33685086349276,
+            37.469410555652615
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 27,
+        "mabaar_ID": 6023,
+        "Width": 6,
+        "Hierarchy": 5,
+        "jahat_harkat": 1,
+        "Name": null,
+        "keyfiat_mabaar": 15,
+        "trafic": 1,
+        "Shape_Length": 30.41472528167157,
+        "traffic": "نامشخص",
+        "width": "نامشخص",
+        "hierarchy": "نامشخص"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 28,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            57.33685086349276,
+            37.469410555652615
+          ],
+          [
+            57.33710469768485,
+            37.46932209809764
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 28,
+        "mabaar_ID": 6023,
+        "Width": 6,
+        "Hierarchy": 5,
+        "jahat_harkat": 1,
+        "Name": null,
+        "keyfiat_mabaar": 15,
+        "trafic": 1,
+        "Shape_Length": 24.497457913136994,
+        "traffic": "نامشخص",
+        "width": "نامشخص",
+        "hierarchy": "نامشخص"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 29,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            57.336719260313195,
+            37.471199531558945
+          ],
+          [
+            57.33675000277015,
+            37.4707311116707
+          ],
+          [
+            57.3367543814082,
+            37.47067938596074
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 29,
+        "mabaar_ID": 6021,
+        "Width": 12,
+        "Hierarchy": 5,
+        "jahat_harkat": 1,
+        "Name": "پرتو",
+        "keyfiat_mabaar": 33,
+        "trafic": 1,
+        "Shape_Length": 57.79076990117747,
+        "traffic": "نامشخص",
+        "width": "نامشخص",
+        "hierarchy": "نامشخص"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 30,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            57.336802852020135,
+            37.47004324588001
+          ],
+          [
+            57.33681317927769,
+            37.46988721862905
+          ],
+          [
+            57.33685086349276,
+            37.469410555652615
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 30,
+        "mabaar_ID": 6021,
+        "Width": 12,
+        "Hierarchy": 5,
+        "jahat_harkat": 1,
+        "Name": "پرتو",
+        "keyfiat_mabaar": 33,
+        "trafic": 1,
+        "Shape_Length": 70.32168856180564,
+        "traffic": "نامشخص",
+        "width": "نامشخص",
+        "hierarchy": "نامشخص"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 31,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            57.3367543814082,
+            37.47067938596074
+          ],
+          [
+            57.33675615779553,
+            37.47065840518506
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 31,
+        "mabaar_ID": 6021,
+        "Width": 12,
+        "Hierarchy": 5,
+        "jahat_harkat": 1,
+        "Name": "پرتو",
+        "keyfiat_mabaar": 33,
+        "trafic": 1,
+        "Shape_Length": 2.332970545755587,
+        "traffic": "نامشخص",
+        "width": "نامشخص",
+        "hierarchy": "نامشخص"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 32,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            57.33675615779553,
+            37.47065840518506
+          ],
+          [
+            57.33678354319636,
+            37.47033489318556
+          ],
+          [
+            57.336802852020135,
+            37.47004324588001
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 32,
+        "mabaar_ID": 6021,
+        "Width": 12,
+        "Hierarchy": 5,
+        "jahat_harkat": 1,
+        "Name": "پرتو",
+        "keyfiat_mabaar": 33,
+        "trafic": 1,
+        "Shape_Length": 68.37441690480046,
+        "traffic": "نامشخص",
+        "width": "نامشخص",
+        "hierarchy": "نامشخص"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 33,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            57.34038820119278,
+            37.468874531491856
+          ],
+          [
+            57.33982020238984,
+            37.46893843456129
+          ],
+          [
+            57.339808640309215,
+            37.46893968105132
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 33,
+        "mabaar_ID": 6037,
+        "Width": 8,
+        "Hierarchy": 5,
+        "jahat_harkat": 1,
+        "Name": "ایمان 3 _ زیارت",
+        "keyfiat_mabaar": 35,
+        "trafic": 1,
+        "Shape_Length": 51.756433463979576,
+        "traffic": "نامشخص",
+        "width": "نامشخص",
+        "hierarchy": "نامشخص"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 34,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            57.339808640309215,
+            37.46893968105132
+          ],
+          [
+            57.339066654241414,
+            37.469019646419156
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 34,
+        "mabaar_ID": 6037,
+        "Width": 8,
+        "Hierarchy": 5,
+        "jahat_harkat": 1,
+        "Name": "ایمان 3 _ زیارت",
+        "keyfiat_mabaar": 35,
+        "trafic": 1,
+        "Shape_Length": 66.20911699284477,
+        "traffic": "نامشخص",
+        "width": "نامشخص",
+        "hierarchy": "نامشخص"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 35,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            57.33863783037845,
+            37.46931922056859
+          ],
+          [
+            57.33875692360417,
+            37.46953276643928
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 35,
+        "mabaar_ID": 6031,
+        "Width": 6,
+        "Hierarchy": 5,
+        "jahat_harkat": 1,
+        "Name": null,
+        "keyfiat_mabaar": 45,
+        "trafic": 1,
+        "Shape_Length": 25.92662088074844,
+        "traffic": "نامشخص",
+        "width": "نامشخص",
+        "hierarchy": "نامشخص"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 36,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            57.33709843778933,
+            37.46926356764463
+          ],
+          [
+            57.33791176598081,
+            37.469021942406805
+          ],
+          [
+            57.33807096922228,
+            37.468967103939164
+          ],
+          [
+            57.33888011738748,
+            37.46864890472935
+          ],
+          [
+            57.33898418857416,
+            37.468612207208764
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 36,
+        "mabaar_ID": 6029,
+        "Width": 12,
+        "Hierarchy": 5,
+        "jahat_harkat": 1,
+        "Name": "ایمان 2 _ هنگامه",
+        "keyfiat_mabaar": 45,
+        "trafic": 1,
+        "Shape_Length": 181.93941875421118,
+        "traffic": "نامشخص",
+        "width": "نامشخص",
+        "hierarchy": "نامشخص"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 37,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            57.34152399496398,
+            37.4704818386375
+          ],
+          [
+            57.33972473896095,
+            37.47128047606683
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 37,
+        "mabaar_ID": 6013,
+        "Width": 8,
+        "Hierarchy": 5,
+        "jahat_harkat": 1,
+        "Name": "استقلال 10",
+        "keyfiat_mabaar": 48,
+        "trafic": 1,
+        "Shape_Length": 182.1080832046597,
+        "traffic": "نامشخص",
+        "width": "نامشخص",
+        "hierarchy": "نامشخص"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 38,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            57.3390250311182,
+            37.47160250068863
+          ],
+          [
+            57.33873912783772,
+            37.471734079228064
+          ],
+          [
+            57.33862215327808,
+            37.47178012191642
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 38,
+        "mabaar_ID": 6013,
+        "Width": 8,
+        "Hierarchy": 5,
+        "jahat_harkat": 1,
+        "Name": "استقلال 10",
+        "keyfiat_mabaar": 48,
+        "trafic": 1,
+        "Shape_Length": 40.72870881384481,
+        "traffic": "نامشخص",
+        "width": "نامشخص",
+        "hierarchy": "نامشخص"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 39,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            57.33824921187109,
+            37.47185222139436
+          ],
+          [
+            57.33793388080358,
+            37.47188532226216
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 39,
+        "mabaar_ID": 6013,
+        "Width": 8,
+        "Hierarchy": 5,
+        "jahat_harkat": 1,
+        "Name": "استقلال 10",
+        "keyfiat_mabaar": 48,
+        "trafic": 1,
+        "Shape_Length": 28.12368840756357,
+        "traffic": "نامشخص",
+        "width": "نامشخص",
+        "hierarchy": "نامشخص"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 40,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            57.33862215327808,
+            37.47178012191642
+          ],
+          [
+            57.33832838399116,
+            37.4718439103717
+          ],
+          [
+            57.33824921187109,
+            37.47185222139436
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 40,
+        "mabaar_ID": 6013,
+        "Width": 8,
+        "Hierarchy": 5,
+        "jahat_harkat": 1,
+        "Name": "استقلال 10",
+        "keyfiat_mabaar": 48,
+        "trafic": 1,
+        "Shape_Length": 33.9842773532088,
+        "traffic": "نامشخص",
+        "width": "نامشخص",
+        "hierarchy": "نامشخص"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 41,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            57.33972473896095,
+            37.47128047606683
+          ],
+          [
+            57.3390250311182,
+            37.47160250068863
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 41,
+        "mabaar_ID": 6013,
+        "Width": 8,
+        "Hierarchy": 5,
+        "jahat_harkat": 1,
+        "Name": "استقلال 10",
+        "keyfiat_mabaar": 48,
+        "trafic": 1,
+        "Shape_Length": 71.44550028497846,
+        "traffic": "نامشخص",
+        "width": "نامشخص",
+        "hierarchy": "نامشخص"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 42,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            57.341878681300656,
+            37.47098375408697
+          ],
+          [
+            57.340069556507366,
+            37.47178586037799
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 42,
+        "mabaar_ID": 6041,
+        "Width": 8,
+        "Hierarchy": 5,
+        "jahat_harkat": 1,
+        "Name": "استقلال 12",
+        "keyfiat_mabaar": 47,
+        "trafic": 1,
+        "Shape_Length": 183.0568167771881,
+        "traffic": "نامشخص",
+        "width": "نامشخص",
+        "hierarchy": "نامشخص"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 43,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            57.340069556507366,
+            37.47178586037799
+          ],
+          [
+            57.33896121544986,
+            37.4722758443426
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 43,
+        "mabaar_ID": 6041,
+        "Width": 8,
+        "Hierarchy": 5,
+        "jahat_harkat": 1,
+        "Name": "استقلال 12",
+        "keyfiat_mabaar": 47,
+        "trafic": 1,
+        "Shape_Length": 112.07067844353817,
+        "traffic": "نامشخص",
+        "width": "نامشخص",
+        "hierarchy": "نامشخص"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 44,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            57.34138400027827,
+            37.47028372971268
+          ],
+          [
+            57.34060561620805,
+            37.47043725598965
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 44,
+        "mabaar_ID": 6002,
+        "Width": 18,
+        "Hierarchy": 4,
+        "jahat_harkat": 5,
+        "Name": "میرزاکوچک خان جنگلی",
+        "keyfiat_mabaar": 47,
+        "trafic": 3,
+        "Shape_Length": 70.905551854794,
+        "traffic": "نامشخص",
+        "width": "نامشخص",
+        "hierarchy": "نامشخص"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 45,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            57.337268621754646,
+            37.47115916637113
+          ],
+          [
+            57.337144512020295,
+            37.47117040545595
+          ],
+          [
+            57.33707754286118,
+            37.47117566670378
+          ],
+          [
+            57.33684759148356,
+            37.47119098408625
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 45,
+        "mabaar_ID": 6002,
+        "Width": 18,
+        "Hierarchy": 4,
+        "jahat_harkat": 5,
+        "Name": "میرزاکوچک خان جنگلی",
+        "keyfiat_mabaar": 47,
+        "trafic": 3,
+        "Shape_Length": 37.3997992754982,
+        "traffic": "نامشخص",
+        "width": "نامشخص",
+        "hierarchy": "نامشخص"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 46,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            57.33935217465585,
+            37.4707225152298
+          ],
+          [
+            57.33845991469943,
+            37.47101629879851
+          ],
+          [
+            57.3381473176209,
+            37.47107935744596
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 46,
+        "mabaar_ID": 6002,
+        "Width": 18,
+        "Hierarchy": 4,
+        "jahat_harkat": 5,
+        "Name": "میرزاکوچک خان جنگلی",
+        "keyfiat_mabaar": 47,
+        "trafic": 3,
+        "Shape_Length": 113.87863161101122,
+        "traffic": "نامشخص",
+        "width": "نامشخص",
+        "hierarchy": "نامشخص"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 47,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            57.33684759148356,
+            37.47119098408625
+          ],
+          [
+            57.336719260313195,
+            37.471199531558945
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 47,
+        "mabaar_ID": 6002,
+        "Width": 18,
+        "Hierarchy": 4,
+        "jahat_harkat": 5,
+        "Name": "میرزاکوچک خان جنگلی",
+        "keyfiat_mabaar": 47,
+        "trafic": 3,
+        "Shape_Length": 11.387234971048262,
+        "traffic": "نامشخص",
+        "width": "نامشخص",
+        "hierarchy": "نامشخص"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 48,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            57.3381473176209,
+            37.47107935744596
+          ],
+          [
+            57.33781445859738,
+            37.4711097346452
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 48,
+        "mabaar_ID": 6002,
+        "Width": 18,
+        "Hierarchy": 4,
+        "jahat_harkat": 5,
+        "Name": "میرزاکوچک خان جنگلی",
+        "keyfiat_mabaar": 47,
+        "trafic": 3,
+        "Shape_Length": 29.62541114106246,
+        "traffic": "نامشخص",
+        "width": "نامشخص",
+        "hierarchy": "نامشخص"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 49,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            57.33781445859738,
+            37.4711097346452
+          ],
+          [
+            57.337268621754646,
+            37.47115916637113
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 49,
+        "mabaar_ID": 6002,
+        "Width": 18,
+        "Hierarchy": 4,
+        "jahat_harkat": 5,
+        "Name": "میرزاکوچک خان جنگلی",
+        "keyfiat_mabaar": 47,
+        "trafic": 3,
+        "Shape_Length": 48.5762185458078,
+        "traffic": "نامشخص",
+        "width": "نامشخص",
+        "hierarchy": "نامشخص"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 50,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            57.336719260313195,
+            37.471199531558945
+          ],
+          [
+            57.33609164121234,
+            37.47124133455511
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 50,
+        "mabaar_ID": 6002,
+        "Width": 18,
+        "Hierarchy": 4,
+        "jahat_harkat": 5,
+        "Name": "میرزاکوچک خان جنگلی",
+        "keyfiat_mabaar": 47,
+        "trafic": 3,
+        "Shape_Length": 55.69063422040236,
+        "traffic": "نامشخص",
+        "width": "نامشخص",
+        "hierarchy": "نامشخص"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 51,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            57.34060561620805,
+            37.47043725598965
+          ],
+          [
+            57.33988198725409,
+            37.47058032063886
+          ],
+          [
+            57.33940338708868,
+            37.47070565319267
+          ],
+          [
+            57.33935217465585,
+            37.4707225152298
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 51,
+        "mabaar_ID": 6002,
+        "Width": 18,
+        "Hierarchy": 4,
+        "jahat_harkat": 5,
+        "Name": "میرزاکوچک خان جنگلی",
+        "keyfiat_mabaar": 47,
+        "trafic": 3,
+        "Shape_Length": 115.37258158441725,
+        "traffic": "نامشخص",
+        "width": "نامشخص",
+        "hierarchy": "نامشخص"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 52,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            57.340475034836494,
+            37.472381259610565
+          ],
+          [
+            57.340069556507366,
+            37.47178586037799
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 52,
+        "mabaar_ID": 6012,
+        "Width": 12,
+        "Hierarchy": 5,
+        "jahat_harkat": 1,
+        "Name": "طالقانی شرقی 14 _ شهید صفدری",
+        "keyfiat_mabaar": 47,
+        "trafic": 2,
+        "Shape_Length": 75.15883089990368,
+        "traffic": "نامشخص",
+        "width": "نامشخص",
+        "hierarchy": "نامشخص"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 53,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            57.33956594708184,
+            37.47105256848042
+          ],
+          [
+            57.33935217465585,
+            37.4707225152298
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 53,
+        "mabaar_ID": 6012,
+        "Width": 12,
+        "Hierarchy": 5,
+        "jahat_harkat": 1,
+        "Name": "طالقانی شرقی 14 _ شهید صفدری",
+        "keyfiat_mabaar": 47,
+        "trafic": 2,
+        "Shape_Length": 41.20848813870666,
+        "traffic": "نامشخص",
+        "width": "نامشخص",
+        "hierarchy": "نامشخص"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 54,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            57.340069556507366,
+            37.47178586037799
+          ],
+          [
+            57.33972473896095,
+            37.47128047606683
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 54,
+        "mabaar_ID": 6012,
+        "Width": 12,
+        "Hierarchy": 5,
+        "jahat_harkat": 1,
+        "Name": "طالقانی شرقی 14 _ شهید صفدری",
+        "keyfiat_mabaar": 47,
+        "trafic": 2,
+        "Shape_Length": 63.82317104690052,
+        "traffic": "نامشخص",
+        "width": "نامشخص",
+        "hierarchy": "نامشخص"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 55,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            57.33972473896095,
+            37.47128047606683
+          ],
+          [
+            57.33956594708184,
+            37.47105256848042
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 55,
+        "mabaar_ID": 6012,
+        "Width": 12,
+        "Hierarchy": 5,
+        "jahat_harkat": 1,
+        "Name": "طالقانی شرقی 14 _ شهید صفدری",
+        "keyfiat_mabaar": 47,
+        "trafic": 2,
+        "Shape_Length": 28.92191446006013,
+        "traffic": "نامشخص",
+        "width": "نامشخص",
+        "hierarchy": "نامشخص"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 56,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            57.33862215327808,
+            37.47178012191642
+          ],
+          [
+            57.33893017129666,
+            37.47223045673437
+          ],
+          [
+            57.33896121544986,
+            37.4722758443426
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 56,
+        "mabaar_ID": 6010,
+        "Width": 12,
+        "Hierarchy": 5,
+        "jahat_harkat": 1,
+        "Name": "همت",
+        "keyfiat_mabaar": 45,
+        "trafic": 2,
+        "Shape_Length": 62.63829454534461,
+        "traffic": "نامشخص",
+        "width": "نامشخص",
+        "hierarchy": "نامشخص"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 57,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            57.33896121544986,
+            37.4722758443426
+          ],
+          [
+            57.33936665082781,
+            37.4728685965458
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 57,
+        "mabaar_ID": 6010,
+        "Width": 12,
+        "Hierarchy": 5,
+        "jahat_harkat": 1,
+        "Name": "همت",
+        "keyfiat_mabaar": 45,
+        "trafic": 2,
+        "Shape_Length": 74.89893066472246,
+        "traffic": "نامشخص",
+        "width": "نامشخص",
+        "hierarchy": "نامشخص"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 58,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            57.337517218201,
+            37.47192905946628
+          ],
+          [
+            57.337393333431486,
+            37.47194206304721
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 58,
+        "mabaar_ID": 6011,
+        "Width": 12,
+        "Hierarchy": 5,
+        "jahat_harkat": 1,
+        "Name": "شهید پرتانی",
+        "keyfiat_mabaar": 25,
+        "trafic": 1,
+        "Shape_Length": 11.048989628373523,
+        "traffic": "نامشخص",
+        "width": "نامشخص",
+        "hierarchy": "نامشخص"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 59,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            57.337393333431486,
+            37.47194206304721
+          ],
+          [
+            57.33638419685116,
+            37.47204798533165
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 59,
+        "mabaar_ID": 6011,
+        "Width": 12,
+        "Hierarchy": 5,
+        "jahat_harkat": 1,
+        "Name": "شهید پرتانی",
+        "keyfiat_mabaar": 25,
+        "trafic": 2,
+        "Shape_Length": 90.00240473464997,
+        "traffic": "نامشخص",
+        "width": "نامشخص",
+        "hierarchy": "نامشخص"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 60,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            57.33793388080358,
+            37.47188532226216
+          ],
+          [
+            57.33781445859738,
+            37.4711097346452
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 60,
+        "mabaar_ID": 6018,
+        "Width": 8,
+        "Hierarchy": 5,
+        "jahat_harkat": 1,
+        "Name": "شهید سبحانی",
+        "keyfiat_mabaar": 48,
+        "trafic": 1,
+        "Shape_Length": 86.69181760749908,
+        "traffic": "نامشخص",
+        "width": "نامشخص",
+        "hierarchy": "نامشخص"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 61,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            57.33845666611627,
+            37.47017416358024
+          ],
+          [
+            57.33856116260674,
+            37.470395487857765
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 61,
+        "mabaar_ID": 6030,
+        "Width": 6,
+        "Hierarchy": 5,
+        "jahat_harkat": 1,
+        "Name": null,
+        "keyfiat_mabaar": 45,
+        "trafic": 1,
+        "Shape_Length": 26.235518479290644,
+        "traffic": "نامشخص",
+        "width": "نامشخص",
+        "hierarchy": "نامشخص"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 62,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            57.33719650208281,
+            37.47061904502889
+          ],
+          [
+            57.33807426080478,
+            37.47053593311228
+          ],
+          [
+            57.33814866915372,
+            37.47052481906829
+          ],
+          [
+            57.338220548608376,
+            37.470505883843025
+          ],
+          [
+            57.33856116260674,
+            37.470395487857765
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 62,
+        "mabaar_ID": 6026,
+        "Width": 8,
+        "Hierarchy": 5,
+        "jahat_harkat": 1,
+        "Name": "ایمان 8 _ آوا",
+        "keyfiat_mabaar": 25,
+        "trafic": 1,
+        "Shape_Length": 124.06462572904778,
+        "traffic": "نامشخص",
+        "width": "نامشخص",
+        "hierarchy": "نامشخص"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 63,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            57.33856116260674,
+            37.470395487857765
+          ],
+          [
+            57.33893380996667,
+            37.47027470900591
+          ],
+          [
+            57.339013990199554,
+            37.470254119816694
+          ],
+          [
+            57.339276487842056,
+            37.47020356047658
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 63,
+        "mabaar_ID": 6026,
+        "Width": 8,
+        "Hierarchy": 5,
+        "jahat_harkat": 1,
+        "Name": "ایمان 8 _ آوا",
+        "keyfiat_mabaar": 25,
+        "trafic": 1,
+        "Shape_Length": 66.90066062075411,
+        "traffic": "نامشخص",
+        "width": "نامشخص",
+        "hierarchy": "نامشخص"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 64,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            57.33824921187109,
+            37.47185222139436
+          ],
+          [
+            57.3381907071099,
+            37.47142574486485
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 64,
+        "mabaar_ID": 6016,
+        "Width": 8,
+        "Hierarchy": 5,
+        "jahat_harkat": 1,
+        "Name": "ابریشم",
+        "keyfiat_mabaar": 38,
+        "trafic": 1,
+        "Shape_Length": 47.59670051530279,
+        "traffic": "نامشخص",
+        "width": "نامشخص",
+        "hierarchy": "نامشخص"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 65,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            57.3381907071099,
+            37.47142574486485
+          ],
+          [
+            57.3381473176209,
+            37.47107935744596
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 65,
+        "mabaar_ID": 6016,
+        "Width": 8,
+        "Hierarchy": 5,
+        "jahat_harkat": 1,
+        "Name": "ابریشم",
+        "keyfiat_mabaar": 38,
+        "trafic": 1,
+        "Shape_Length": 38.620421309299765,
+        "traffic": "نامشخص",
+        "width": "نامشخص",
+        "hierarchy": "نامشخص"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 66,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            57.3381907071099,
+            37.47142574486485
+          ],
+          [
+            57.3383445029405,
+            37.47139253990166
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 66,
+        "mabaar_ID": 6017,
+        "Width": 6,
+        "Hierarchy": 5,
+        "jahat_harkat": 1,
+        "Name": null,
+        "keyfiat_mabaar": 50,
+        "trafic": 1,
+        "Shape_Length": 14.089477678157696,
+        "traffic": "نامشخص",
+        "width": "نامشخص",
+        "hierarchy": "نامشخص"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 67,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            57.337393333431486,
+            37.47194206304721
+          ],
+          [
+            57.337343872924514,
+            37.47166935419799
+          ],
+          [
+            57.33731508617156,
+            37.471509710554884
+          ],
+          [
+            57.337268621754646,
+            37.47115916637113
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 67,
+        "mabaar_ID": 6019,
+        "Width": 8,
+        "Hierarchy": 5,
+        "jahat_harkat": 1,
+        "Name": "میرزاکوچک خان 7 _ حریر",
+        "keyfiat_mabaar": 25,
+        "trafic": 2,
+        "Shape_Length": 87.57003317952396,
+        "traffic": "نامشخص",
+        "width": "نامشخص",
+        "hierarchy": "نامشخص"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 68,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            57.33867325653885,
+            37.47144359885702
+          ],
+          [
+            57.33885345434454,
+            37.471368027223825
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 68,
+        "mabaar_ID": 6015,
+        "Width": 8,
+        "Hierarchy": 5,
+        "jahat_harkat": 1,
+        "Name": null,
+        "keyfiat_mabaar": 38,
+        "trafic": 1,
+        "Shape_Length": 18.005135219110514,
+        "traffic": "نامشخص",
+        "width": "نامشخص",
+        "hierarchy": "نامشخص"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 69,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            57.33885345434454,
+            37.471368027223825
+          ],
+          [
+            57.33913872577984,
+            37.47124838882125
+          ],
+          [
+            57.33933329405208,
+            37.47115851648672
+          ],
+          [
+            57.33956594708184,
+            37.47105256848042
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 69,
+        "mabaar_ID": 6015,
+        "Width": 8,
+        "Hierarchy": 5,
+        "jahat_harkat": 1,
+        "Name": null,
+        "keyfiat_mabaar": 38,
+        "trafic": 1,
+        "Shape_Length": 72.082676208189,
+        "traffic": "نامشخص",
+        "width": "نامشخص",
+        "hierarchy": "نامشخص"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 70,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            57.337354673333415,
+            37.472213916603145
+          ],
+          [
+            57.33740260616291,
+            37.472393239171346
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 70,
+        "mabaar_ID": 6007,
+        "Width": 6,
+        "Hierarchy": 5,
+        "jahat_harkat": 1,
+        "Name": null,
+        "keyfiat_mabaar": 30,
+        "trafic": 1,
+        "Shape_Length": 20.34111295986338,
+        "traffic": "نامشخص",
+        "width": "نامشخص",
+        "hierarchy": "نامشخص"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 71,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            57.33740260616291,
+            37.472393239171346
+          ],
+          [
+            57.33745506892501,
+            37.47251578340231
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 71,
+        "mabaar_ID": 6007,
+        "Width": 6,
+        "Hierarchy": 5,
+        "jahat_harkat": 1,
+        "Name": null,
+        "keyfiat_mabaar": 30,
+        "trafic": 1,
+        "Shape_Length": 14.365113297038798,
+        "traffic": "نامشخص",
+        "width": "نامشخص",
+        "hierarchy": "نامشخص"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 72,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            57.33745506892501,
+            37.47251578340231
+          ],
+          [
+            57.337462058313015,
+            37.472603879253654
+          ],
+          [
+            57.33756209997249,
+            37.4728313589584
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 72,
+        "mabaar_ID": 6007,
+        "Width": 6,
+        "Hierarchy": 5,
+        "jahat_harkat": 1,
+        "Name": null,
+        "keyfiat_mabaar": 30,
+        "trafic": 1,
+        "Shape_Length": 36.53594513498383,
+        "traffic": "نامشخص",
+        "width": "نامشخص",
+        "hierarchy": "نامشخص"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 73,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            57.337936168533126,
+            37.472416323530844
+          ],
+          [
+            57.33778803976289,
+            37.47244701407382
+          ],
+          [
+            57.33745506892501,
+            37.47251578340231
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 73,
+        "mabaar_ID": 6008,
+        "Width": 6,
+        "Hierarchy": 5,
+        "jahat_harkat": 1,
+        "Name": null,
+        "keyfiat_mabaar": 35,
+        "trafic": 1,
+        "Shape_Length": 43.948301241701316,
+        "traffic": "نامشخص",
+        "width": "نامشخص",
+        "hierarchy": "نامشخص"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 74,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            57.33807276304096,
+            37.47263902647907
+          ],
+          [
+            57.33756209997249,
+            37.4728313589584
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 74,
+        "mabaar_ID": 6005,
+        "Width": 8,
+        "Hierarchy": 5,
+        "jahat_harkat": 1,
+        "Name": "دانش آموز",
+        "keyfiat_mabaar": 40,
+        "trafic": 1,
+        "Shape_Length": 49.94231635881464,
+        "traffic": "نامشخص",
+        "width": "نامشخص",
+        "hierarchy": "نامشخص"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 75,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            57.33756209997249,
+            37.4728313589584
+          ],
+          [
+            57.336773621710535,
+            37.473121700073555
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 75,
+        "mabaar_ID": 6005,
+        "Width": 8,
+        "Hierarchy": 5,
+        "jahat_harkat": 1,
+        "Name": "دانش آموز",
+        "keyfiat_mabaar": 40,
+        "trafic": 2,
+        "Shape_Length": 76.80095896490846,
+        "traffic": "نامشخص",
+        "width": "نامشخص",
+        "hierarchy": "نامشخص"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 76,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            57.33719383282959,
+            37.47242756246796
+          ],
+          [
+            57.33740260616291,
+            37.472393239171346
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 76,
+        "mabaar_ID": 6006,
+        "Width": 6,
+        "Hierarchy": 5,
+        "jahat_harkat": 1,
+        "Name": null,
+        "keyfiat_mabaar": 35,
+        "trafic": 1,
+        "Shape_Length": 18.849131100049362,
+        "traffic": "نامشخص",
+        "width": "نامشخص",
+        "hierarchy": "نامشخص"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 77,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            57.33687420930111,
+            37.47168127255728
+          ],
+          [
+            57.33684759148356,
+            37.47119098408625
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 77,
+        "mabaar_ID": 6020,
+        "Width": 6,
+        "Hierarchy": 5,
+        "jahat_harkat": 1,
+        "Name": "شفیع",
+        "keyfiat_mabaar": 35,
+        "trafic": 1,
+        "Shape_Length": 54.445127955768044,
+        "traffic": "نامشخص",
+        "width": "نامشخص",
+        "hierarchy": "نامشخص"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 78,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            57.33827257112963,
+            37.473349628441404
+          ],
+          [
+            57.33814951186007,
+            37.47309123616634
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 78,
+        "mabaar_ID": 6004,
+        "Width": 6,
+        "Hierarchy": 5,
+        "jahat_harkat": 1,
+        "Name": "طالقانی 20",
+        "keyfiat_mabaar": 45,
+        "trafic": 1,
+        "Shape_Length": 30.662559399117747,
+        "traffic": "نامشخص",
+        "width": "نامشخص",
+        "hierarchy": "نامشخص"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 79,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            57.33720282741163,
+            37.47066641905606
+          ],
+          [
+            57.33675615779553,
+            37.47065840518506
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 79,
+        "mabaar_ID": 6022,
+        "Width": 6,
+        "Hierarchy": 5,
+        "jahat_harkat": 1,
+        "Name": null,
+        "keyfiat_mabaar": 35,
+        "trafic": 1,
+        "Shape_Length": 39.50703943720925,
+        "traffic": "نامشخص",
+        "width": "نامشخص",
+        "hierarchy": "نامشخص"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 80,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            57.33705107187528,
+            37.47388666139662
+          ],
+          [
+            57.33824841796038,
+            37.47336024718013
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 80,
+        "mabaar_ID": 99053,
+        "Width": 24,
+        "Hierarchy": 2,
+        "jahat_harkat": 1,
+        "Name": "طالقانی شرقی",
+        "keyfiat_mabaar": 49,
+        "trafic": 5,
+        "Shape_Length": 120.91182485332047,
+        "traffic": "نامشخص",
+        "width": "نامشخص",
+        "hierarchy": "نامشخص"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 81,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            57.33827257112963,
+            37.473349628441404
+          ],
+          [
+            57.339131797049426,
+            37.47297185536921
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 81,
+        "mabaar_ID": 99053,
+        "Width": 24,
+        "Hierarchy": 2,
+        "jahat_harkat": 1,
+        "Name": "طالقانی شرقی",
+        "keyfiat_mabaar": 49,
+        "trafic": 4,
+        "Shape_Length": 86.7685197326812,
+        "traffic": "نامشخص",
+        "width": "نامشخص",
+        "hierarchy": "نامشخص"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 82,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            57.339774354388666,
+            37.47268933827027
+          ],
+          [
+            57.340475034836494,
+            37.472381259610565
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 82,
+        "mabaar_ID": 99053,
+        "Width": 24,
+        "Hierarchy": 2,
+        "jahat_harkat": 1,
+        "Name": "طالقانی شرقی",
+        "keyfiat_mabaar": 49,
+        "trafic": 4,
+        "Shape_Length": 70.75902157462633,
+        "traffic": "نامشخص",
+        "width": "نامشخص",
+        "hierarchy": "نامشخص"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 83,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            57.33936665082781,
+            37.4728685965458
+          ],
+          [
+            57.339774354388666,
+            37.47268933827027
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 83,
+        "mabaar_ID": 99053,
+        "Width": 24,
+        "Hierarchy": 2,
+        "jahat_harkat": 1,
+        "Name": "طالقانی شرقی",
+        "keyfiat_mabaar": 49,
+        "trafic": 4,
+        "Shape_Length": 41.17215702832724,
+        "traffic": "نامشخص",
+        "width": "نامشخص",
+        "hierarchy": "نامشخص"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 84,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            57.339131797049426,
+            37.47297185536921
+          ],
+          [
+            57.33936665082781,
+            37.4728685965458
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 84,
+        "mabaar_ID": 99053,
+        "Width": 24,
+        "Hierarchy": 2,
+        "jahat_harkat": 1,
+        "Name": "طالقانی شرقی",
+        "keyfiat_mabaar": 49,
+        "trafic": 4,
+        "Shape_Length": 23.71673204169516,
+        "traffic": "نامشخص",
+        "width": "نامشخص",
+        "hierarchy": "نامشخص"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 85,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            57.34168005822089,
+            37.471852123120044
+          ],
+          [
+            57.34230043062183,
+            37.47158055754791
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 85,
+        "mabaar_ID": 99053,
+        "Width": 24,
+        "Hierarchy": 2,
+        "jahat_harkat": 1,
+        "Name": "طالقانی شرقی",
+        "keyfiat_mabaar": 49,
+        "trafic": 5,
+        "Shape_Length": 62.58520000007729,
+        "traffic": "نامشخص",
+        "width": "نامشخص",
+        "hierarchy": "نامشخص"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 86,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            57.34102000189046,
+            37.47214164071981
+          ],
+          [
+            57.34131767986141,
+            37.472010751869924
+          ],
+          [
+            57.34168005822089,
+            37.471852123120044
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 86,
+        "mabaar_ID": 99053,
+        "Width": 24,
+        "Hierarchy": 2,
+        "jahat_harkat": 1,
+        "Name": "طالقانی شرقی",
+        "keyfiat_mabaar": 49,
+        "trafic": 4,
+        "Shape_Length": 66.6195105826719,
+        "traffic": "نامشخص",
+        "width": "نامشخص",
+        "hierarchy": "نامشخص"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 87,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            57.340475034836494,
+            37.472381259610565
+          ],
+          [
+            57.34102000189046,
+            37.47214164071981
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 87,
+        "mabaar_ID": 99053,
+        "Width": 24,
+        "Hierarchy": 2,
+        "jahat_harkat": 1,
+        "Name": "طالقانی شرقی",
+        "keyfiat_mabaar": 49,
+        "trafic": 4,
+        "Shape_Length": 55.03455252319879,
+        "traffic": "نامشخص",
+        "width": "نامشخص",
+        "hierarchy": "نامشخص"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 88,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            57.34230043062183,
+            37.47158055754791
+          ],
+          [
+            57.341878682431535,
+            37.470983754083704
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 88,
+        "mabaar_ID": 99067,
+        "Width": 32,
+        "Hierarchy": 2,
+        "jahat_harkat": 2,
+        "Name": "بلوار استقلال",
+        "keyfiat_mabaar": 47,
+        "trafic": 3,
+        "Shape_Length": 75.99156353380488,
+        "traffic": "نامشخص",
+        "width": "نامشخص",
+        "hierarchy": "نامشخص"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 89,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            57.33996369616648,
+            37.46827377540128
+          ],
+          [
+            57.33968331093401,
+            37.46787697145204
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 89,
+        "mabaar_ID": 99067,
+        "Width": 32,
+        "Hierarchy": 2,
+        "jahat_harkat": 2,
+        "Name": "بلوار استقلال",
+        "keyfiat_mabaar": 47,
+        "trafic": 4,
+        "Shape_Length": 50.52472536879286,
+        "traffic": "نامشخص",
+        "width": "نامشخص",
+        "hierarchy": "نامشخص"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 90,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            57.340469757443465,
+            37.46898994735812
+          ],
+          [
+            57.34038820232364,
+            37.468874531488595
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 90,
+        "mabaar_ID": 99067,
+        "Width": 32,
+        "Hierarchy": 2,
+        "jahat_harkat": 2,
+        "Name": "بلوار استقلال",
+        "keyfiat_mabaar": 47,
+        "trafic": 3,
+        "Shape_Length": 14.695824355914839,
+        "traffic": "نامشخص",
+        "width": "نامشخص",
+        "hierarchy": "نامشخص"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 91,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            57.34038820232364,
+            37.468874531488595
+          ],
+          [
+            57.33996369616648,
+            37.46827377540128
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 91,
+        "mabaar_ID": 99067,
+        "Width": 32,
+        "Hierarchy": 2,
+        "jahat_harkat": 2,
+        "Name": "بلوار استقلال",
+        "keyfiat_mabaar": 47,
+        "trafic": 3,
+        "Shape_Length": 76.49395278249636,
+        "traffic": "نامشخص",
+        "width": "نامشخص",
+        "hierarchy": "نامشخص"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 92,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            57.34073830812345,
+            37.469369990104305
+          ],
+          [
+            57.340469757443465,
+            37.46898994735812
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 92,
+        "mabaar_ID": 99067,
+        "Width": 32,
+        "Hierarchy": 2,
+        "jahat_harkat": 2,
+        "Name": "بلوار استقلال",
+        "keyfiat_mabaar": 47,
+        "trafic": 3,
+        "Shape_Length": 48.39076617118825,
+        "traffic": "نامشخص",
+        "width": "نامشخص",
+        "hierarchy": "نامشخص"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 93,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            57.34138400027827,
+            37.47028372971268
+          ],
+          [
+            57.34073830812345,
+            37.469369990104305
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 93,
+        "mabaar_ID": 99067,
+        "Width": 32,
+        "Hierarchy": 2,
+        "jahat_harkat": 2,
+        "Name": "بلوار استقلال",
+        "keyfiat_mabaar": 47,
+        "trafic": 3,
+        "Shape_Length": 116.3466484250317,
+        "traffic": "نامشخص",
+        "width": "نامشخص",
+        "hierarchy": "نامشخص"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 94,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            57.341878682431535,
+            37.470983754083704
+          ],
+          [
+            57.34152399496398,
+            37.4704818386375
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 94,
+        "mabaar_ID": 99067,
+        "Width": 32,
+        "Hierarchy": 2,
+        "jahat_harkat": 2,
+        "Name": "بلوار استقلال",
+        "keyfiat_mabaar": 47,
+        "trafic": 3,
+        "Shape_Length": 63.909252470363924,
+        "traffic": "نامشخص",
+        "width": "نامشخص",
+        "hierarchy": "نامشخص"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 95,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            57.34152399496398,
+            37.4704818386375
+          ],
+          [
+            57.34138400027827,
+            37.47028372971268
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 95,
+        "mabaar_ID": 99067,
+        "Width": 32,
+        "Hierarchy": 2,
+        "jahat_harkat": 2,
+        "Name": "بلوار استقلال",
+        "keyfiat_mabaar": 47,
+        "trafic": 3,
+        "Shape_Length": 25.225269022840077,
+        "traffic": "نامشخص",
+        "width": "نامشخص",
+        "hierarchy": "نامشخص"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 96,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            57.3390250311182,
+            37.47160250068863
+          ],
+          [
+            57.33885345434454,
+            37.471368027223825
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 96,
+        "mabaar_ID": 6014,
+        "Width": 6,
+        "Hierarchy": 5,
+        "jahat_harkat": 1,
+        "Name": null,
+        "keyfiat_mabaar": 45,
+        "trafic": 1,
+        "Shape_Length": 30.11424997613903,
+        "traffic": "نامشخص",
+        "width": "نامشخص",
+        "hierarchy": "نامشخص"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 97,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            57.34037281634987,
+            37.469406688029956
+          ],
+          [
+            57.340469757443465,
+            37.46898994735812
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 97,
+        "mabaar_ID": 6035,
+        "Width": 6,
+        "Hierarchy": 5,
+        "jahat_harkat": 1,
+        "Name": null,
+        "keyfiat_mabaar": 20,
+        "trafic": 1,
+        "Shape_Length": 47.02255092478241,
+        "traffic": "نامشخص",
+        "width": "نامشخص",
+        "hierarchy": "نامشخص"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 98,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            57.33975141886449,
+            37.46919423666371
+          ],
+          [
+            57.339808640309215,
+            37.46893968105132
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 98,
+        "mabaar_ID": 6038,
+        "Width": 6,
+        "Hierarchy": 5,
+        "jahat_harkat": 1,
+        "Name": null,
+        "keyfiat_mabaar": 25,
+        "trafic": 1,
+        "Shape_Length": 28.69095012470763,
+        "traffic": "نامشخص",
+        "width": "نامشخص",
+        "hierarchy": "نامشخص"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 99,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            57.336464230871876,
+            37.47066987833145
+          ],
+          [
+            57.3367543814082,
+            37.47067938596074
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 99,
+        "mabaar_ID": 6025,
+        "Width": 6,
+        "Hierarchy": 5,
+        "jahat_harkat": 1,
+        "Name": null,
+        "keyfiat_mabaar": 40,
+        "trafic": 1,
+        "Shape_Length": 25.678407467323257,
+        "traffic": "نامشخص",
+        "width": "نامشخص",
+        "hierarchy": "نامشخص"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 100,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            57.33968331093401,
+            37.46787697145204
+          ],
+          [
+            57.33877478079585,
+            37.46823807058259
+          ],
+          [
+            57.33873038350343,
+            37.4682557159337
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 100,
+        "mabaar_ID": 99040,
+        "Width": 30,
+        "Hierarchy": 2,
+        "jahat_harkat": 4,
+        "Name": "امام خمینی شرقی",
+        "keyfiat_mabaar": 50,
+        "trafic": 3,
+        "Shape_Length": 94.16149745414047,
+        "traffic": "نامشخص",
+        "width": "نامشخص",
+        "hierarchy": "نامشخص"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 101,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            57.336943283119425,
+            37.46896597396643
+          ],
+          [
+            57.336803386525226,
+            37.469021572527524
+          ],
+          [
+            57.33549276074795,
+            37.469547710860475
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 101,
+        "mabaar_ID": 99040,
+        "Width": 30,
+        "Hierarchy": 2,
+        "jahat_harkat": 4,
+        "Name": "امام خمینی شرقی",
+        "keyfiat_mabaar": 50,
+        "trafic": 4,
+        "Shape_Length": 143.58798684716865,
+        "traffic": "نامشخص",
+        "width": "نامشخص",
+        "hierarchy": "نامشخص"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 102,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            57.33873038350343,
+            37.4682557159337
+          ],
+          [
+            57.336943283119425,
+            37.46896597396643
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 102,
+        "mabaar_ID": 99040,
+        "Width": 30,
+        "Hierarchy": 2,
+        "jahat_harkat": 4,
+        "Name": "امام خمینی شرقی",
+        "keyfiat_mabaar": 50,
+        "trafic": 3,
+        "Shape_Length": 176.5859244986912,
+        "traffic": "نامشخص",
+        "width": "نامشخص",
+        "hierarchy": "نامشخص"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 103,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            57.33548163907619,
+            37.46955214201022
+          ],
+          [
+            57.3358586606522,
+            37.470598934695346
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 103,
+        "mabaar_ID": 99070,
+        "Width": 24,
+        "Hierarchy": 2,
+        "jahat_harkat": 1,
+        "Name": "هفده شهریور جنوبی",
+        "keyfiat_mabaar": 48,
+        "trafic": 5,
+        "Shape_Length": 120.82513379807234,
+        "traffic": "نامشخص",
+        "width": "نامشخص",
+        "hierarchy": "نامشخص"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 104,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            57.33605694864519,
+            37.471145677403484
+          ],
+          [
+            57.33609164121234,
+            37.47124133455511
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 104,
+        "mabaar_ID": 99070,
+        "Width": 24,
+        "Hierarchy": 2,
+        "jahat_harkat": 1,
+        "Name": "هفده شهریور جنوبی",
+        "keyfiat_mabaar": 48,
+        "trafic": 5,
+        "Shape_Length": 11.047004825570069,
+        "traffic": "نامشخص",
+        "width": "نامشخص",
+        "hierarchy": "نامشخص"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 105,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            57.336773621710535,
+            37.473121700073555
+          ],
+          [
+            57.336822215441636,
+            37.473255679519916
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 105,
+        "mabaar_ID": 99070,
+        "Width": 24,
+        "Hierarchy": 2,
+        "jahat_harkat": 1,
+        "Name": "هفده شهریور جنوبی",
+        "keyfiat_mabaar": 48,
+        "trafic": 5,
+        "Shape_Length": 15.472707756711973,
+        "traffic": "نامشخص",
+        "width": "نامشخص",
+        "hierarchy": "نامشخص"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 106,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            57.336822215441636,
+            37.473255679519916
+          ],
+          [
+            57.33705107187528,
+            37.47388666139662
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 106,
+        "mabaar_ID": 99070,
+        "Width": 24,
+        "Hierarchy": 2,
+        "jahat_harkat": 1,
+        "Name": "هفده شهریور جنوبی",
+        "keyfiat_mabaar": 48,
+        "trafic": 5,
+        "Shape_Length": 72.86940282653109,
+        "traffic": "نامشخص",
+        "width": "نامشخص",
+        "hierarchy": "نامشخص"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 107,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            57.33638419685116,
+            37.47204798533165
+          ],
+          [
+            57.3365082280965,
+            37.47238996589217
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 107,
+        "mabaar_ID": 99070,
+        "Width": 24,
+        "Hierarchy": 2,
+        "jahat_harkat": 1,
+        "Name": "هفده شهریور جنوبی",
+        "keyfiat_mabaar": 48,
+        "trafic": 5,
+        "Shape_Length": 39.49380393453475,
+        "traffic": "نامشخص",
+        "width": "نامشخص",
+        "hierarchy": "نامشخص"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 108,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            57.33623270478574,
+            37.47163028501409
+          ],
+          [
+            57.33638419685116,
+            37.47204798533165
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 108,
+        "mabaar_ID": 99070,
+        "Width": 24,
+        "Hierarchy": 2,
+        "jahat_harkat": 1,
+        "Name": "هفده شهریور جنوبی",
+        "keyfiat_mabaar": 48,
+        "trafic": 5,
+        "Shape_Length": 48.23831578787053,
+        "traffic": "نامشخص",
+        "width": "نامشخص",
+        "hierarchy": "نامشخص"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 109,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            57.3358586606522,
+            37.470598934695346
+          ],
+          [
+            57.33605694864519,
+            37.471145677403484
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 109,
+        "mabaar_ID": 99070,
+        "Width": 24,
+        "Hierarchy": 2,
+        "jahat_harkat": 1,
+        "Name": "هفده شهریور جنوبی",
+        "keyfiat_mabaar": 48,
+        "trafic": 5,
+        "Shape_Length": 63.14075735966056,
+        "traffic": "نامشخص",
+        "width": "نامشخص",
+        "hierarchy": "نامشخص"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 110,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            57.3365082280965,
+            37.47238996589217
+          ],
+          [
+            57.336773621710535,
+            37.473121700073555
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 110,
+        "mabaar_ID": 99070,
+        "Width": 24,
+        "Hierarchy": 2,
+        "jahat_harkat": 1,
+        "Name": "هفده شهریور جنوبی",
+        "keyfiat_mabaar": 48,
+        "trafic": 5,
+        "Shape_Length": 84.50477794110039,
+        "traffic": "نامشخص",
+        "width": "نامشخص",
+        "hierarchy": "نامشخص"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 111,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            57.33609164121234,
+            37.47124133455511
+          ],
+          [
+            57.33623270478574,
+            37.47163028501409
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 111,
+        "mabaar_ID": 99070,
+        "Width": 24,
+        "Hierarchy": 2,
+        "jahat_harkat": 1,
+        "Name": "هفده شهریور جنوبی",
+        "keyfiat_mabaar": 48,
+        "trafic": 5,
+        "Shape_Length": 44.9181045323879,
+        "traffic": "نامشخص",
+        "width": "نامشخص",
+        "hierarchy": "نامشخص"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 112,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            57.338931843666074,
+            37.472232901852315
+          ],
+          [
+            57.33893017129666,
+            37.47223045673437
+          ],
+          [
+            57.338129006469465,
+            37.472546632293366
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 112,
+        "mabaar_ID": 6009,
+        "Width": 8,
+        "Hierarchy": 5,
+        "jahat_harkat": 1,
+        "Name": "استقلال 12",
+        "keyfiat_mabaar": 42,
+        "trafic": 1,
+        "Shape_Length": 79.35961543947592,
+        "traffic": "نامشخص",
+        "width": "نامشخص",
+        "hierarchy": "نامشخص"
+      }
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply font-modam;
+}
+:root {
+  --background: #b1b2b9;
+  --sidebar: #191f25;
+  --box:#9095a1;
+  --text: #191f25;
+}
+
+@keyframes bounce-left {
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+  50% {
+    transform: translateX(-30px);
+  }
+}
+
+@keyframes bounce-down {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(10px);
+  }
+}
+
+.animate-bounce-left {
+  animation: bounce-left 1s infinite;
+}
+
+.animate-bounce-down {
+  animation: bounce-down 1s infinite;
+}
